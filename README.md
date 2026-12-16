@@ -15,38 +15,37 @@ This sample demonstrates how to load and display shapefile data using the Syncfu
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the available `.sln` file if present; otherwise open `BlazorApp1.csproj`.
-3. Restore all NuGet packages.
-4. Set `BlazorApp1` as the startup project if required.
-5. Build the project.
-6. Run the application using `Ctrl+F5`.
-7. Open the local URL displayed by the application in your browser.
+* Clone or download this repository.
+* Open the project (`BlazorApp1.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Restore the NuGet packages by running the following command:
-   ```bash
-   dotnet restore
-   ```
-5. Build the application by running the following command:
-   ```bash
-   dotnet build
-   ```
-6. Run the application by executing the following command:
-   ```bash
-   dotnet run
-   ```
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp1.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
